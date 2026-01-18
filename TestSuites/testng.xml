@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel="tests" name="Suite">
+	<Listeners>
+		<listner class-name="Ecommerce.TestComponents.Listeners"></listner>
+	</Listeners>
+
+	<test thread-count="5" name="Submit order">
+		<classes>
+
+			<class
+				name="SeleniumFramework.EcommerceAutomation.StandAloneTest" />
+		</classes>
+	</test> <!-- Test -->
+
+	<test thread-count="5" name="Error validation">
+		<classes>
+
+			<class
+				name="SeleniumFramework.EcommerceAutomation.Errorvalidations" />
+		</classes>
+	</test>
+</suite> <!-- Suite -->
+
+ 

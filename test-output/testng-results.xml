@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="0" total="6" passed="2" failed="2" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-18T12:28:32 IST" name="Suite" finished-at="2026-01-18T12:29:21 IST" duration-ms="48117">
+    <groups>
+      <group name="ErrorValidations">
+        <method signature="Errorvalidations.submitOrder()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" name="submitOrder" class="SeleniumFramework.EcommerceAutomation.Errorvalidations"/>
+      </group> <!-- ErrorValidations -->
+      <group name="purchaseOrder">
+        <method signature="StandAloneTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" name="submitOrder" class="SeleniumFramework.EcommerceAutomation.StandAloneTest"/>
+      </group> <!-- purchaseOrder -->
+    </groups>
+    <test started-at="2026-01-18T12:28:32 IST" name="Error validation" finished-at="2026-01-18T12:28:59 IST" duration-ms="26148">
+      <class name="SeleniumFramework.EcommerceAutomation.Errorvalidations">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:32 IST" name="launchApplication" finished-at="2026-01-18T12:28:35 IST" duration-ms="2670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productValidationError()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:35 IST" name="productValidationError" finished-at="2026-01-18T12:28:38 IST" duration-ms="2912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productValidationError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:38 IST" name="tearDown" finished-at="2026-01-18T12:28:41 IST" duration-ms="2848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:41 IST" name="launchApplication" finished-at="2026-01-18T12:28:44 IST" duration-ms="2984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method retried="true" signature="submitOrder()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:44 IST" name="submitOrder" finished-at="2026-01-18T12:28:45 IST" duration-ms="1439" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Incorrect email or password.] but found [Incorrect emasil or password]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect emasil or password]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at SeleniumFramework.EcommerceAutomation.Errorvalidations.submitOrder(Errorvalidations.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:45 IST" name="tearDown" finished-at="2026-01-18T12:28:48 IST" duration-ms="2737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:48 IST" name="launchApplication" finished-at="2026-01-18T12:28:51 IST" duration-ms="2798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:51 IST" name="submitOrder" finished-at="2026-01-18T12:28:54 IST" duration-ms="2915" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Incorrect email or password.] but found [Incorrect emasil or password]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect emasil or password]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at SeleniumFramework.EcommerceAutomation.Errorvalidations.submitOrder(Errorvalidations.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumFramework.EcommerceAutomation.Errorvalidations@343570b7]" started-at="2026-01-18T12:28:54 IST" name="tearDown" finished-at="2026-01-18T12:28:59 IST" duration-ms="4742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- SeleniumFramework.EcommerceAutomation.Errorvalidations -->
+    </test> <!-- Error validation -->
+    <test started-at="2026-01-18T12:28:32 IST" name="Submit order" finished-at="2026-01-18T12:29:21 IST" duration-ms="48117">
+      <class name="SeleniumFramework.EcommerceAutomation.StandAloneTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:28:33 IST" name="launchApplication" finished-at="2026-01-18T12:28:35 IST" duration-ms="2064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:28:35 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-18T12:28:54 IST" duration-ms="19229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{pass=Dirash@1234, product=ZARA COAT 3, email=dirash@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:28:54 IST" name="tearDown" finished-at="2026-01-18T12:28:59 IST" duration-ms="4703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:28:59 IST" name="launchApplication" finished-at="2026-01-18T12:29:02 IST" duration-ms="3288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:29:02 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-18T12:29:20 IST" duration-ms="17480" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{pass=Dirash@1234, product=ADIDAS ORIGINAL, email=dirash+1@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element is not clickable at point (1012, 557)
+  (Session info: chrome=144.0.7559.59)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7fef416884c8f18181fbb1dc6b1f2a3c, clickElement {id=f.63A8A5C8CE4F51A8A142EDCC11DA2E9C.d.CE2E175471ABF440A32BE5F9DFF7F192.e.109}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.59, chrome: {chromedriverVersion: 144.0.7559.31 (18537d992890..., userDataDir: C:\Users\diras\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61482}, goog:processID: 12472, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61482/devtoo..., se:cdpVersion: 144.0.7559.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7fef416884c8f18181fbb1dc6b1f2a3c)] -> css selector: .ta-item:nth-of-type(2)]
+Session ID: 7fef416884c8f18181fbb1dc6b1f2a3c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (1012, 557)
+  (Session info: chrome=144.0.7559.59)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7fef416884c8f18181fbb1dc6b1f2a3c, clickElement {id=f.63A8A5C8CE4F51A8A142EDCC11DA2E9C.d.CE2E175471ABF440A32BE5F9DFF7F192.e.109}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.59, chrome: {chromedriverVersion: 144.0.7559.31 (18537d992890..., userDataDir: C:\Users\diras\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61482}, goog:processID: 12472, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61482/devtoo..., se:cdpVersion: 144.0.7559.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7fef416884c8f18181fbb1dc6b1f2a3c)] -> css selector: .ta-item:nth-of-type(2)]
+Session ID: 7fef416884c8f18181fbb1dc6b1f2a3c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+at Ecommerce.pageObjects.CheckOutPage.selectcountry(CheckOutPage.java:39)
+at SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder(StandAloneTest.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:29:20 IST" name="tearDown" finished-at="2026-01-18T12:29:21 IST" duration-ms="999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]" started-at="2026-01-18T12:29:21 IST" name="OrderHistoryTest" finished-at="2026-01-18T12:29:21 IST" depends-on-methods="SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method SeleniumFramework.EcommerceAutomation.StandAloneTest.OrderHistoryTest() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb depends on not successfully finished methods 
+[SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method SeleniumFramework.EcommerceAutomation.StandAloneTest.OrderHistoryTest() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb depends on not successfully finished methods 
+[SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+      </class> <!-- SeleniumFramework.EcommerceAutomation.StandAloneTest -->
+    </test> <!-- Submit order -->
+  </suite> <!-- Suite -->
+</testng-results>

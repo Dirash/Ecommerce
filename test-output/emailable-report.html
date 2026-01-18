@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Error validation</a></td><td class="num">1</td><td class="num">0</td><td class="num attn">1</td><td class="num attn">1</td><td class="num">26,148</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Submit order</a></td><td class="num">1</td><td class="num attn">1</td><td class="num">0</td><td class="num attn">1</td><td class="num">48,117</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">2</th><th class="num attn">1</th><th class="num attn">1</th><th class="num attn">2</th><th class="num">74,265</th><th colspan="2"></th></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Error validation &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.Errorvalidations</td><td><a href="#m0">submitOrder</a></td><td rowspan="1">1768719531409</td><td rowspan="1">2915</td></tr><tr><th colspan="4">Error validation &#8212; retried</th></tr><tr class="retriedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.Errorvalidations</td><td><a href="#m1">submitOrder</a></td><td rowspan="1">1768719524425</td><td rowspan="1">1439</td></tr><tr><th colspan="4">Error validation &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.Errorvalidations</td><td><a href="#m2">productValidationError</a></td><td rowspan="1">1768719515655</td><td rowspan="1">2912</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Submit order &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.StandAloneTest</td><td><a href="#m3">submitOrder</a></td><td rowspan="1">1768719542536</td><td rowspan="1">17480</td></tr><tr><th colspan="4">Submit order &#8212; skipped</th></tr><tr class="skippedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.StandAloneTest</td><td><a href="#m4">OrderHistoryTest</a></td><td rowspan="1">1768719561048</td><td rowspan="1">0</td></tr><tr><th colspan="4">Submit order &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">SeleniumFramework.EcommerceAutomation.StandAloneTest</td><td><a href="#m5">submitOrder</a></td><td rowspan="1">1768719515301</td><td rowspan="1">19229</td></tr></tbody>
+</table>
+<h2>Error validation</h2><h3 id="m0">SeleniumFramework.EcommerceAutomation.Errorvalidations#submitOrder</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect emasil or password]
+	at SeleniumFramework.EcommerceAutomation.Errorvalidations.submitOrder(Errorvalidations.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 21 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">SeleniumFramework.EcommerceAutomation.Errorvalidations#submitOrder</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect emasil or password]
+	at SeleniumFramework.EcommerceAutomation.Errorvalidations.submitOrder(Errorvalidations.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 21 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">SeleniumFramework.EcommerceAutomation.Errorvalidations#productValidationError</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Submit order</h2><h3 id="m3">SeleniumFramework.EcommerceAutomation.StandAloneTest#submitOrder</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{pass=Dirash@1234, product=ADIDAS ORIGINAL, email=dirash+1@gmail.com}</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (1012, 557)
+  (Session info: chrome=144.0.7559.59)
+Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7fef416884c8f18181fbb1dc6b1f2a3c, clickElement {id=f.63A8A5C8CE4F51A8A142EDCC11DA2E9C.d.CE2E175471ABF440A32BE5F9DFF7F192.e.109}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.59, chrome: {chromedriverVersion: 144.0.7559.31 (18537d992890..., userDataDir: C:\Users\diras\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61482}, goog:processID: 12472, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61482/devtoo..., se:cdpVersion: 144.0.7559.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7fef416884c8f18181fbb1dc6b1f2a3c)] -&gt; css selector: .ta-item:nth-of-type(2)]
+Session ID: 7fef416884c8f18181fbb1dc6b1f2a3c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+	at Ecommerce.pageObjects.CheckOutPage.selectcountry(CheckOutPage.java:39)
+	at SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder(StandAloneTest.java:50)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 20 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">SeleniumFramework.EcommerceAutomation.StandAloneTest#OrderHistoryTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method SeleniumFramework.EcommerceAutomation.StandAloneTest.OrderHistoryTest() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb depends on not successfully finished methods 
+[SeleniumFramework.EcommerceAutomation.StandAloneTest.submitOrder() on instance SeleniumFramework.EcommerceAutomation.StandAloneTest@41a2befb]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 8 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">SeleniumFramework.EcommerceAutomation.StandAloneTest#submitOrder</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{pass=Dirash@1234, product=ZARA COAT 3, email=dirash@gmail.com}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
